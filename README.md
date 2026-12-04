@@ -13,7 +13,7 @@ Prebuilt native libraries and development headers for reuse across personal C/C+
 | Library | Version | Linkage |
 |---|---|---|
 | GLFW | 3.6.0 | Static |
-| GLEW | 2.3.4 | Static |
+| GLEW | 2.3.1 | Static |
 
 ## Directory Structure
 
